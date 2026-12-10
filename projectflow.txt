@@ -1,0 +1,2 @@
+1]create git reop and clone in local
+2]create code.py some code is there (it will save a csv file to new file )
