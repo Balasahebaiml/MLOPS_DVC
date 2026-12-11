@@ -1,2 +1,11 @@
 1]create git reop and clone in local
 2]create code.py some code is there (it will save a csv file to new file )
+3] before start the DVC install plz push the code to main branch
+4] pip install DVC
+5] DVC init
+6] make a folder at locate as s3 to store the data.
+7] Now you can add the folder to dvc , now we have s3 folder at local in case if your are ising the s3 Url then give the rul 
+   --> eg - : "dvc remote add -d myremote s3"
+8] next "dvc add data/" -- now onward whenveye data has get changes in the data folder dvc has be to track it 
+
+
